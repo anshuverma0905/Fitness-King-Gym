@@ -1,0 +1,6 @@
+{
+  "name": "Fitness King Gym",
+  "description": "Premium luxury gym website for Fitness King Gym in Jalalpur, Ballia, Uttar Pradesh, featuring direct trials, membership scheduling, and inquiries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
